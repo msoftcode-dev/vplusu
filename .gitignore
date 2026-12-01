@@ -1,0 +1,22 @@
+# credentials
+application/config/database.php
+old_erp/application/config/database.php
+
+# logs / cache
+application/logs/*
+!application/logs/index.html
+old_erp/application/logs/*
+!old_erp/application/logs/index.html
+application/cache/*
+!application/cache/index.html
+
+# server files
+.ftpquota
+.user.ini
+php.info
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
