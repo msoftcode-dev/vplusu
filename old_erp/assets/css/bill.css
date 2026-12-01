@@ -1,0 +1,87 @@
+body,html {
+    padding: 0;
+    margin: 0;
+}
+.bill-format{
+    min-height: 350px;
+}
+.bill-card .header{
+    background: #004672;
+    color: #fff;
+}
+.bill-card .header h1 {
+	font-size: 25px;
+	text-transform: uppercase;
+	text-align: center;
+	margin: 10px 0 0px;
+	padding-bottom: 30px;
+}
+.comp-info{
+    padding: 0 20px 20px 25px;
+    background: #fff;
+    min-height:450px;
+}
+.challan-info{
+    padding: 0 20px 20px 25px;
+    background: #fff;
+    min-height:450px;
+}
+.comp-info p{
+    font-size: 14px;
+}
+.logo-set img{
+    width:120px;
+}
+.heading {
+	background: #004672 !important;
+	color: #fff;
+	padding: 5px 15px;
+	text-align: center;
+	margin-bottom: 10px;
+	font-weight: 600;
+	font-size: 15px;
+}
+.challan-info h3{
+      font-size: 22px;
+      margin: 0;
+      text-align: right;
+     text-transform: uppercase;
+    padding-top: 15px;
+}
+.challan-info .list-group {
+	padding-left: 0;
+	margin-bottom: 20px;
+	margin-top: 20px;
+}
+.challan-info .list-group-item:first-child {
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+.challan-info .list-group-item:last-child {
+    margin-bottom: 0;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.challan-info .list-group-item {
+	margin-bottom: 2px;
+	background-color: transparent;
+	border: 1px solid #004672;
+}
+.challan-info p{
+    font-size: 14px;
+}
+.main-table .table-striped tbody > tr:nth-of-type(2n) {
+	background-color: #e9f6ff;
+}
+.notes{
+    padding: 0 0 25px 25px;
+}
+.notes p{
+    font-size: 14px;
+}
+@media only screen and (max-width: 990px) {
+    .auth_sign{
+        padding-left: 40px;
+        padding-bottom: 40px;
+    } 
+}

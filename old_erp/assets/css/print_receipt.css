@@ -1,0 +1,110 @@
+body {
+	background: #fef6dd !important;
+    font-family: 'Oswald' !important;
+}
+
+page {
+	background: white;
+	display: block;
+	margin: 0px auto;
+	border: 5px solid #000;
+	background: url("../../img/logo_page.png") #fef6dd !important;
+	background-repeat: no-repeat !important;
+	background-size: 50% !important;
+	background-position: center !important;
+	position: relative !important;
+    width: 95% !important;
+    height: auto !important;
+}
+
+.heading_receipt {
+	font-family: 'Oswald';
+	color: #373737;
+	font-size: 32px;
+	font-weight: 900;
+	text-transform: uppercase;
+}
+
+.title_set {
+	padding: 20px 0 0 20px;
+}
+
+.title_set p {
+	font-size: 15px;
+	margin-bottom: .5rem;
+	color: #373737;
+}
+
+.other_set {
+	padding: 20px 20px 0 0;
+}
+
+.other_heading {
+	font-size: 27px;
+	color: #373737;
+	font-weight: 900;
+	text-transform: uppercase;
+	text-align: right;
+}
+
+.other_set p {
+	text-align: right;
+	font-size: 17px;
+	color: #f50101;
+	font-weight: bold;
+}
+
+.br{
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #373737;
+}
+
+.footer_make p {
+	color: #928f8f !important;
+	font-size: 15px !important;
+	text-align: center !important;
+	border-top: 1px dashed #373737 !important;
+}
+
+.underline {
+	text-decoration: underline;
+}
+
+.table_set{
+    padding: 20px;
+}
+
+.table_set table thead {
+	background: #000;
+	color: #fff;
+	font-size: 17px;
+}
+
+.table-bordered > tbody > tr > td, .table-bordered > tbody > tr > th, .table-bordered > tfoot > tr > td, .table-bordered > tfoot > tr > th, .table-bordered > thead > tr > td, .table-bordered > thead > tr > th {
+	border: 1px solid !important;
+}
+
+.table tbody {
+	color: #000;
+	font-size: 15px;
+}
+
+.lines {
+	border-top: 2px dashed #373737;
+	margin: 100px  10px 50px;
+    position: relative;
+}
+
+.scissors {
+	width: 40px;
+	position: absolute;
+	top: -21px;
+	right: 0;
+}
+
+.copy_s {
+	font-size: 18px;
+	color: #000;
+	padding: 30px 0 10px 30px;
+	font-weight: bold;
+}

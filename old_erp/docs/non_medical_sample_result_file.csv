@@ -1,0 +1,4 @@
+student_name,test_date,batch_name,class_name,mobile_no,stream,roll_no,phy,phy_right,phy_wrong,phy_blank,che,che_right,che_wrong,che_blank,math,math_right,math_wrong,math_blank,out_of,score,total_right,total_wrong,total_blank,rank
+Mukesh,08-03-2020,dropper batch,12,9896336355,non-medical,101,102,28,10,7,115,31,9,5,310,80,10,0,600,527,139,29,12,1
+Rekha,08-03-2020,dropper batch,12,9896336355,non-medical,102,77,22,11,12,112,31,12,2,330,84,6,0,600,519,137,29,14,2
+Renu,08-03-2020,dropper batch,12,9896993093,non-medical,103,112,31,12,2,130,35,10,0,231,64,25,1,600,473,130,47,3,3

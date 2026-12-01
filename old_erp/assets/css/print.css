@@ -1,0 +1,627 @@
+@import url('https://fonts.googleapis.com/css?family=Kodchasan:300,400,500|Montserrat:400,500,600|Open+Sans:300,400,600|Oswald:200,300,400,500,600|Roboto:100,300,400,500,700');
+@font-face {
+	font-family: 'theme';
+	src:url('../fonts/PatuaOne.ttf');
+	font-weight: normal;
+	font-style: normal;
+}
+
+body,html{
+    font-family: 'Oswald', sans-serif; 
+    height: 99%;
+    margin: 0;
+    padding: 0;
+}
+
+.fee_receipt page {
+    border: 2px solid #000;
+}
+
+.fee_receipt .header {
+    padding: 5px 15px 5px;
+    border-bottom: 2px double #000;
+    background: #fdfdfd;
+}
+
+.top-filed{
+    margin-bottom: 7px;
+}
+
+.fee_receipt .header h2 {
+    font-size: 30px;
+    line-height: 25px;
+    margin: 0;
+    text-align: center;
+    text-transform: uppercase;
+    color: #e40f00;
+    margin-bottom: 5px;
+}
+
+.fee_receipt .sub {
+    font-size: 15px;
+}
+
+.fee_receipt .table {
+    font-size: 15px;
+    color: #000;
+    font-weight: 400;
+}
+
+.bottom-header {
+    padding: 5px 50px;
+}
+
+.receipt_no{
+    text-decoration: underline;
+}
+
+.student_details {
+    padding: 0px 50px 5px;
+    border-bottom: 2px solid #000;
+}
+
+.student_details p {
+    font-size: 15px;
+    margin-top: 4px !important;
+    border-top: 1px solid #111;
+    padding-top: 4px;
+}
+
+.bottom-header p{
+    font-size: 15px;
+}
+
+.paid_col {
+    background: #e6e6e6;
+}
+
+.pay_type{
+    color: rgb(129, 129, 129);
+}
+
+.fee_receipt .table-bordered > tbody > tr > td, .fee_receipt .table-bordered > tbody > tr > th, .fee_receipt .table-bordered > tfoot > tr > td, .fee_receipt .table-bordered > tfoot > tr > th, .fee_receipt .table-bordered > thead > tr > td, .fee_receipt .table-bordered > thead > tr > th {
+    border: 1px solid #eaeaea;
+}
+
+/* .student_details p span{
+} */
+
+.table {
+	font-size: 15px;
+	color: #000;
+	font-weight: 600;
+}
+
+.table-std-name {
+	font-size: 17px;
+	text-align: left;
+	background: #000;
+	color: #fff;
+}
+
+.table > tbody > tr > td, .table > tbody > tr > th, .table > tfoot > tr > td, .table > tfoot > tr > th, .table > thead > tr > td, .table > thead > tr > th {
+	padding: 8px;
+	line-height: 1.42857143;
+	vertical-align: top;
+	border-top: 1px dashed #2e2c2c;
+	border-right: 1px dashed;
+	border-left: 1px dashed;
+	border-bottom: 1px dashed;
+}
+
+.theme{
+    font-family: 'theme' !important;
+}
+
+.fft{
+    font-family: 'theme';
+}
+
+.logo-div{
+    text-align: center;
+}
+
+.sub {
+	font-size: 22px;
+	color: #5c5c5c;
+	font-weight: normal;
+}
+
+@font-face{
+    font-family:'myTitle';
+    src:url("../fonts/title.ttf");
+}
+
+.subjects {
+	padding: 10px;
+	border: 1px solid #ccc;
+	display: inline-block;
+	margin: 0 1px;
+	color: #000;
+}
+
+.subject-h5 {
+	margin: 5px 0;
+	background: #000;
+	color: #fff;
+	padding: 5px;
+	font-size: 16px;
+}
+
+.appli-to {
+	padding: 40px 25px 0;
+	font-size: 16px;
+	line-height: 2;
+	font-weight: bold;
+	color: #000;
+	font-family: 'theme';
+}
+
+.img-cls {
+	text-align: right;
+	padding-right: 30px;
+	padding-top: 0px;
+}
+
+.img-cls img {
+	width: 120px;
+	height: 140px;
+	border: 2px solid #595959;
+}
+
+.text-data {
+	padding: 0 25px;
+	font-size: 14px;
+	color: #000;
+	font-weight: bold;
+	font-family: 'Roboto';
+    text-align: justify;
+}
+
+.header {
+	padding: 10px 15px 10px;
+	border-bottom: 6px double #1c81ed;
+	background: #fdfdfd;
+}
+
+.reg-title {
+	text-align: center;
+	background: #000;
+	color: #fff;
+	font-family: 'theme';
+	padding: 10px;
+	margin-top: 0;
+}
+
+.title-div {
+	margin-top: 10px;
+}
+
+.fee_receipt .title-div {
+	margin-top: 3px;
+}
+
+/*
+.header img {
+	width: 148px;
+	position: absolute;
+	top: -9px;
+}
+
+*/
+/*
+.header img {
+	width: 130px;
+}
+
+*/
+.header p{
+    font-weight: bold;
+}
+
+.text-div {
+	padding: 15px 0px 0px;
+}
+
+.text-div p {
+	font-size: 14px;
+	margin-bottom: 12px !important;
+	border-bottom: 1px solid #333;
+	padding-bottom: 5px;
+}
+
+.text-div .l-p {
+	border-bottom: none;
+	background: #e3e3e3;
+	padding: 5px;
+	font-size: 11px;
+	text-align: center;
+	color: #000;
+	padding-bottom: 5px;
+}
+
+.title-div p {
+	font-size: 11px;
+	background: #e3e3e3;
+	color: #090909;
+	padding: 5px;
+	text-align: center;
+}
+
+.header h2 {
+	font-size: 51px;
+	line-height: 35px;
+	margin: 0;
+	text-align: center;
+	text-transform: uppercase;
+    color: #e40f00;
+    margin-bottom: 5px;
+}
+
+.top_base {
+	padding: 7px;
+	background: #5f4da0;
+}
+
+.top_base p {
+	color: #fff;
+	padding-left: 30px;
+	margin-bottom: 0;
+    font-family: 'Oswald';
+    text-align: center;
+}
+
+.some_padding {
+	padding: 15px 10px 0;
+	font-family: 'Roboto';
+}
+
+.office_line{
+    font-size: 25px;
+    text-align: center;
+    color: #666;
+}
+
+.footer {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	text-align: center;
+}
+
+.std_photo img {
+	width: 120px;
+	height: 140px;
+	box-shadow: 0 0 2px #cacaca;
+}
+
+.custom_th {
+	background: #f4fde6;
+	color: #707070;
+}
+
+.title-font{
+    font-family: 'Oswald', sans-serif !important;
+}
+
+.big-size{
+    font-size: 30px;
+}
+
+.theme-color{
+    color: #007bff;
+}
+
+.myhr {
+	margin: .5rem 0;
+	border-top: 2px solid rgb(12, 54, 113);
+	width: 85%;
+	margin-left: 7.5%;
+}
+
+.opacity75{
+    opacity: .75;
+}
+
+.placeholder{
+    width: 125px;
+    height: 135px;
+    border: 2px solid #999;
+    margin-left: 28%;
+    position: relative;
+}
+
+.placeholder img{
+    width: 100%;
+    height: 132px;
+}
+
+p{
+    margin: 0 !important;
+}
+
+.custom_p{
+    padding: 0 20px;
+}
+
+.my_table_setting{
+    margin: 40px 0 25px;
+}
+
+p.contact_info{
+    opacity: .75;
+    font-size: .95em;
+}
+
+p.contact_info a{
+    text-decoration: underline;
+    color: #3b81b7;
+}
+
+.bottom-setting h3{
+    margin-right: 20px;
+    font-variant: small-caps;
+}
+
+.bottom-setting p{
+    font-size: 15px;
+    color: #5d5d5d;
+    font-variant: small-caps;
+    padding: 50px 0;
+}
+
+.bottom-setting {
+    position: relative;
+}
+
+.bottom-setting img {
+	width: 100px;
+	position: absolute;
+	left: 20%;
+	top: -76px;
+	transform: rotate(-40deg);
+	opacity: .5;
+}
+
+page {
+	background: white;
+	display: block;
+	margin: 10px auto;
+	border: 3px solid #1c81ed;
+/*	background-image: url("../../img/logo_page.png");*/
+/*	background-repeat: no-repeat;*/
+/*	background-size: 50%;*/
+/*	background-position: center;*/
+	position: relative;
+}
+
+.page{
+    width: 98%;
+    height: 98%;
+    background-size: 25% !important;
+}
+
+.logoHead {
+	position: absolute;
+	width: 90px;
+	left: 39px;
+	top: 48px;
+}
+
+page[size="A4"] {  
+  width: 21cm;
+  height: 29.7cm; 
+}
+
+page[size="A5"] {  
+  width: 210mm;
+  height: 148mm; 
+}
+
+page[size="A10"] {  
+  width: 20cm;
+  height: 28.7cm; 
+}
+
+page[size="B3"] {  
+  width: 21cm;
+  height: 14.8cm; 
+}
+
+.table-bordered > tbody > tr > td, .table-bordered > tbody > tr > th, .table-bordered > tfoot > tr > td, .table-bordered > tfoot > tr > th, .table-bordered > thead > tr > td, .table-bordered > thead > tr > th {
+	border: 1px solid #ed1c43;
+}
+
+@media print {
+  body, page {
+    margin: 0;
+    box-shadow: 0;
+  }
+
+    .placeholder{
+    margin-left: 0%;
+}
+}
+
+.receipt table h1{
+    font-size: 5.5em;
+}
+
+.clg_logo img {
+	width: 250px;
+	padding: 0;
+	margin: 0 40px 0;
+}
+
+.width-30{
+    width: 30%;
+}
+
+.width-70{
+    width: 70%;
+}
+
+.width-50{
+    width: 50%;
+}
+
+.address{
+    font-size:2.8em;
+}
+
+.address p{
+    padding: 3px 10px;
+    color: #000;
+    margin-bottom:  0;
+}
+
+.receipt h2{
+    color: #000;
+    font-size: 3em;
+    padding: 0 15px;
+}
+
+.receipt h3{
+     color: #000;
+    font-size: 2.8em;
+    padding: 0 15px;
+}
+
+.footer p {
+	padding: 8px;
+	font-size: 13px;
+	text-align: center;
+	margin: 0;
+}
+
+.footer_make p{
+    margin-bottom: 0;
+    padding: 5px;
+    color: #000;
+    font-size: 2em;
+    text-align: right;
+}
+
+@media print { 
+.top_base {
+	background: #5f4da0 !important;
+    -webkit-print-color-adjust: exact;
+}
+
+    .top_base p {
+        color: #fff !important;
+         -webkit-print-color-adjust: exact;
+    }
+
+    .text-div .l-p {
+    border-bottom: none;
+    background: #e3e3e3 !important;
+    padding: 5px;
+    font-size: 11px;
+    text-align: center;
+    color: #000 !important;
+    padding-bottom: 5px;
+}
+
+    .img-cls img {
+    width: 120px;
+    height: 140px;
+    border: 2px solid #595959 !important;
+}
+
+.title-div p {
+    background: #e3e3e3 !important;
+    color: #090909 !important;
+}
+
+    .header{
+        border-bottom: 1px solid #000 !important;
+         background: #fdfdfd !important;
+    }
+
+    .reg-title {
+    text-align: center;
+    background: #000 !important;
+    color: #fff !important;
+    font-family: 'theme';
+    padding: 10px;
+    margin-top: 0;
+    -webkit-print-color-adjust: exact;
+}
+
+    .subject-h5 {
+    margin: 5px 0;
+    background: #000 !important;
+    color: #fff !important;
+    padding: 5px;
+    font-size: 16px;
+    -webkit-print-color-adjust: exact;
+}
+
+    page{        
+        border: 4px double #000 !important;
+/*        background-image: url("../../img/logo_page.png") !important;*/
+        background-repeat: no-repeat !important;
+        background-size: 50% !important;
+        background-position: center !important;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .table-striped{
+        opacity: .85 !important;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .col-md-1, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-10, .col-md-11, .col-md-12 {
+        float: left;
+   }
+
+   .col-md-12 {
+        width: 100%;
+   }
+
+   .col-md-11 {
+        width: 91.66666667%;
+   }
+
+   .col-md-10 {
+        width: 83.33333333%;
+   }
+
+   .col-md-9 {
+        width: 75%;
+   }
+
+   .col-md-8 {
+        width: 66.66666667%;
+   }
+
+   .col-md-7 {
+        width: 58.33333333%;
+   }
+
+   .col-md-6 {
+        width: 50%;
+   }
+
+   .col-md-5 {
+        width: 41.66666667%;
+   }
+
+   .col-md-4 {
+        width: 33.33333333%;
+   }
+
+   .col-md-3 {
+        width: 25%;
+   }
+
+   .col-md-2 {
+        width: 16.66666667%;
+   }
+
+   .col-md-1 {
+        width: 8.33333333%;
+   }
+}
