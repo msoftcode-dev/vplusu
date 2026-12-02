@@ -106,10 +106,13 @@ fi
 if command -v php >/dev/null; then
   info "PHP syntax check on changed files"
   BAD=0
+  LINT_LIST="$(mktemp)"
+  git diff --name-only --diff-filter=ACMR "$LOCAL" HEAD -- '*.php' > "$LINT_LIST"
   while IFS= read -r f; do
     [ -f "$f" ] || continue
     out="$(php -l "$f" 2>&1)" || { red "  syntax error in $f"; echo "$out"; BAD=1; }
-  done < <(git diff --name-only --diff-filter=ACMR "$LOCAL" HEAD -- '*.php')
+  done < "$LINT_LIST"
+  rm -f "$LINT_LIST"
   [ "$BAD" = 0 ] || die "PHP syntax errors found; deploy aborted"
 else
   echo "    (php CLI not found, skipping lint)"
