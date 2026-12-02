@@ -12014,6 +12014,7 @@ footer.sticky-footer .copyright {
   font-size: 0.8rem;
 }
 
-body.sidebar-toggled footer.sticky-footer {
+/* scoped to the content wrapper: a misnested footer must never take a full flex row and squeeze the page */
+body.sidebar-toggled #content-wrapper > footer.sticky-footer {
   width: 100%;
 }
