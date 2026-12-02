@@ -137,43 +137,45 @@
     @keyframes riIn { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
     @media (max-width:767px){ .ri-steps .lbl, #riModal .ri-prog .p em{ display:none; } .ri-reason .fix{ margin-left:0; width:100%; } }
 
-    /* ===== compact modal (no scrolling on normal screens) ===== */
-    #riModal .modal-dialog { margin:.5rem auto; }
-    #riModal .ri-head { padding:12px 22px; }
+    /* ===== roomy modal (one size up from compact) ===== */
+    #riModal .modal-dialog { max-width:1400px; width:calc(100% - 3rem); margin:1.5rem auto; }
+    #riModal .ri-head { padding:20px 30px; }
     #riModal .ri-head:after { display:none; }
-    #riModal .ri-head .ico { width:38px; height:38px; border-radius:11px; font-size:17px; margin-right:12px; }
-    #riModal .ri-head h5 { font-size:16px; }
-    #riModal .ri-head .sub { font-size:12px; margin-top:0; }
+    #riModal .ri-head .ico { width:46px; height:46px; border-radius:13px; font-size:20px; margin-right:14px; }
+    #riModal .ri-head h5 { font-size:18px; }
+    #riModal .ri-head .sub { font-size:13px; margin-top:2px; }
     #riModal .ri-prog { margin-top:0; }
-    #riModal .ri-prog .p span { width:22px; height:22px; font-size:10px; }
-    #riModal .ri-prog .ln { max-width:40px; margin:0 8px; }
-    #riModal .modal-body { max-height:calc(100vh - 128px); padding:12px 18px 2px; }
-    #riModal .modal-footer { padding:10px 18px; }
-    #riModal .modal-footer .btn { padding:8px 20px; }
-    #riModal .ri-sec { padding:12px 14px; margin-bottom:10px; border-radius:14px; }
-    #riModal .ri-sec .tt { margin-bottom:8px; }
-    #riModal .ri-sec .tt .n { width:24px; height:24px; font-size:12px; }
-    #riModal .ri-sec .tt h6 { font-size:14px; }
-    #riModal .ri-opt { padding:9px 12px; border-radius:12px; }
-    #riModal .ri-opt .i { width:34px; height:34px; border-radius:10px; font-size:15px; margin-right:10px; }
-    #riModal .ri-opt .tick, #riModal .ri-opt .det { top:6px; right:9px; }
-    #riModal .ri-opt .small { font-size:11px; line-height:1.25; }
-    #riModal .ri-c { font-size:11.5px; padding:3px 10px; }
-    #riModal .ri-chips { gap:5px; }
-    #riModal .ri-tile { padding:10px 12px; border-radius:14px; }
-    #riModal .ri-tile .ic { width:34px; height:34px; font-size:14px; margin-right:10px; }
-    #riModal .ri-tile .num { font-size:22px; }
-    #riModal .ri-tile small { font-size:10px; }
-    #riModal .ri-meterbox { margin:0 0 10px; }
-    #riModal .ri-meterbox .lbl { display:flex; font-size:12px; font-weight:700; color:#33375c; margin-bottom:4px; }
-    #riModal .ri-meter { height:7px; }
-    #riModal .ri-reason { padding:7px 0; gap:8px; }
-    #riModal .ri-reason .ic { width:24px; height:24px; font-size:10px; }
-    #riModal .ri-reason .nm { font-size:13px; }
-    #riModal .ri-reason .fix { padding:4px 6px 4px 10px; }
-    #riModal .ri-rows { max-height:150px; }
-    #riModal .form-control-sm { height:30px; padding:2px 8px; }
-    #riModal .alert { padding:.5rem .8rem; margin-bottom:.5rem; }
+    #riModal .ri-prog .p span { width:26px; height:26px; font-size:11px; }
+    #riModal .ri-prog .ln { max-width:56px; margin:0 10px; }
+    #riModal .modal-body { max-height:calc(100vh - 190px); padding:24px 30px 14px; }
+    #riModal .modal-footer { padding:16px 30px; }
+    #riModal .modal-footer .btn { padding:10px 26px; }
+    #riModal .ri-sec { padding:20px 22px; margin-bottom:16px; border-radius:16px; }
+    #riModal .ri-sec .tt { margin-bottom:14px; }
+    #riModal .ri-sec .tt .n { width:28px; height:28px; font-size:13px; }
+    #riModal .ri-sec .tt h6 { font-size:15px; }
+    #riModal .ri-opt { padding:14px 16px; border-radius:14px; }
+    #riModal .ri-opt .i { width:44px; height:44px; border-radius:12px; font-size:18px; margin-right:14px; }
+    #riModal .ri-opt .tick, #riModal .ri-opt .det { top:10px; right:14px; }
+    #riModal .ri-opt .small { font-size:12px; line-height:1.35; }
+    #riModal .ri-c { font-size:12.5px; padding:5px 13px; }
+    #riModal .ri-chips { gap:8px; }
+    #riModal .ri-tile { padding:16px 18px; border-radius:16px; }
+    #riModal .ri-tile .ic { width:44px; height:44px; font-size:17px; margin-right:14px; }
+    #riModal .ri-tile .num { font-size:28px; }
+    #riModal .ri-tile small { font-size:11px; }
+    #riModal .ri-meterbox { margin:0 0 16px; }
+    #riModal .ri-meterbox .lbl { display:flex; font-size:13px; font-weight:700; color:#33375c; margin-bottom:6px; }
+    #riModal .ri-meter { height:9px; }
+    #riModal .ri-reason { padding:11px 0; gap:10px; }
+    #riModal .ri-reason .ic { width:28px; height:28px; font-size:11px; }
+    #riModal .ri-reason .nm { font-size:14px; }
+    #riModal .ri-reason .fix { padding:6px 8px 6px 12px; }
+    #riModal .ri-rows { max-height:240px; }
+    #riModal .modal-body .row { margin-left:-10px; margin-right:-10px; }
+    #riModal .modal-body .row > [class*="col-"] { padding-left:10px; padding-right:10px; }
+    #riModal .form-control-sm { height:34px; padding:4px 10px; }
+    #riModal .alert { padding:.7rem 1rem; margin-bottom:.6rem; }
 </style>
 
 <div class="container-fluid ri-page">
