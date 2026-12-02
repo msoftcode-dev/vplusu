@@ -25,7 +25,7 @@ KEEP_BACKUPS=10
 
 # Never overwritten / deleted on the live server.
 EXCLUDES=(
-  ".git/" ".gitignore" "deploy.sh" "docs/"
+  ".git/" ".gitignore" "deploy.sh" "docs/whatsapp_webhook_log.txt"
   "application/config/database.php"
   "old_erp/application/config/database.php"
   "application/logs/*" "old_erp/application/logs/*"

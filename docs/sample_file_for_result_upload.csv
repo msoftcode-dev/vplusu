@@ -1,3 +1,7 @@
-Roll ,Total,Score,Right,Wrong,Blank,Rank,C,P,B,M,Stream ,DOE,Test Type 
-123,720,0,0,0,0,0,0,0,0,0,Medical ,12-09-2022,Objective 
-456,300,0,0,0,0,0,0,0,0,0,Non-Medical,12-09-2022,Objective 
+Roll,Stream,Total,Score,Right,Wrong,Blank,Rank,C,P,B,M,DOE
+1001,Medical,720,550,140,10,30,1,150,160,240,0,28-11-2026
+1002,Medical,720,460,120,20,40,2,130,140,190,0,28-11-2026
+1003,Medical,720,370,100,30,50,3,90,100,180,0,28-11-2026
+2001,Non-Medical,300,235,60,5,10,1,75,80,0,80,28-11-2026
+2002,Non-Medical,300,190,50,10,15,2,60,70,0,60,28-11-2026
+2003,Non-Medical,300,148,40,12,23,3,50,48,0,50,28-11-2026

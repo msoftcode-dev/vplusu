@@ -217,9 +217,9 @@
             </div>
             <div class="col-lg-5">
                 <h6 class="font-weight-bold mb-3" style="color:#33375c">Sample files</h6>
-                <a class="ri-sample" href="docs/sample_file_for_result_upload.csv"><span class="i"><i class="fas fa-bullseye"></i></span><div><b>Objective result</b><div class="small" style="color:#8a8eab">Medical + Non-Medical in one file &middot; CSV</div></div><i class="fas fa-download dl"></i></a>
-                <a class="ri-sample" href="docs/sample_subjective.csv"><span class="i"><i class="fas fa-pen"></i></span><div><b>Subjective result</b><div class="small" style="color:#8a8eab">Class &amp; subject wise &middot; CSV</div></div><i class="fas fa-download dl"></i></a>
-                <a class="ri-sample" href="docs/result_fields_formats_sample.xlsx"><span class="i"><i class="far fa-file-excel"></i></span><div><b>Field formats guide</b><div class="small" style="color:#8a8eab">Excel</div></div><i class="fas fa-download dl"></i></a>
+                <a class="ri-sample" href="docs/sample_file_for_result_upload.csv" download="objective_result_sample.csv"><span class="i"><i class="fas fa-bullseye"></i></span><div><b>Objective result</b><div class="small" style="color:#8a8eab">Medical + Non-Medical in one file &middot; CSV with sample data</div></div><i class="fas fa-download dl"></i></a>
+                <a class="ri-sample" href="docs/sample_subjective.csv" download="subjective_result_sample.csv"><span class="i"><i class="fas fa-pen"></i></span><div><b>Subjective result</b><div class="small" style="color:#8a8eab">Class &amp; subject wise &middot; CSV with sample data</div></div><i class="fas fa-download dl"></i></a>
+                <a class="ri-sample" href="docs/result_fields_formats_sample.xlsx" download="result_field_formats_guide.xlsx"><span class="i"><i class="far fa-file-excel"></i></span><div><b>Field formats guide</b><div class="small" style="color:#8a8eab">Excel</div></div><i class="fas fa-download dl"></i></a>
                 <p class="small mb-0" style="color:#8a8eab"><i class="fas fa-magic"></i> Your column names don't need to match &mdash; we match them for you and only ask when something is missing.</p>
             </div>
         </div>

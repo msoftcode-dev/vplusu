@@ -1,5 +1,10 @@
-Rank,Roll,Class,Subject,Total Marks,Obtained Marks,Test Type,DOE
-1,856,12th,Hindi,500,300,Subjective,16-09-2022
-2,857,12th,Hindi,500,280,Subjective,16-09-2022
-3,858,12th,Hindi,500,260,Subjective,16-09-2022
-4,859,12th,Hindi,500,200,Subjective,16-09-2022
+Rank,Roll,Class,Subject,Total Marks,Obtained Marks,DOE
+1,1001,12th,Hindi,100,88,28-11-2026
+2,1002,12th,Hindi,100,81,28-11-2026
+3,1003,12th,Hindi,100,74,28-11-2026
+1,1001,12th,English,100,92,29-11-2026
+2,1003,12th,English,100,85,29-11-2026
+3,1002,12th,English,100,79,29-11-2026
+1,1002,12th,Physics,70,64,30-11-2026
+2,1001,12th,Physics,70,58,30-11-2026
+3,1003,12th,Physics,70,49,30-11-2026
