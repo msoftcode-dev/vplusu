@@ -139,7 +139,8 @@
 
     /* ===== roomy modal (one size up from compact) ===== */
     #riModal .modal-dialog { max-width:1400px; width:calc(100% - 3rem); margin:1.5rem auto; }
-    #riModal .ri-head { padding:20px 30px; }
+    @media (max-width:767px){ #riModal .ri-head, #riModal .modal-body, #riModal .modal-footer { padding-left:18px; padding-right:18px; } }
+    #riModal .ri-head { padding:22px 44px; }
     #riModal .ri-head:after { display:none; }
     #riModal .ri-head .ico { width:46px; height:46px; border-radius:13px; font-size:20px; margin-right:14px; }
     #riModal .ri-head h5 { font-size:18px; }
@@ -147,8 +148,9 @@
     #riModal .ri-prog { margin-top:0; }
     #riModal .ri-prog .p span { width:26px; height:26px; font-size:11px; }
     #riModal .ri-prog .ln { max-width:56px; margin:0 10px; }
-    #riModal .modal-body { max-height:calc(100vh - 190px); padding:24px 30px 14px; }
-    #riModal .modal-footer { padding:16px 30px; }
+    #riModal .modal-body { max-height:calc(100vh - 190px); padding:28px 44px 16px; }
+    #riModal #riMain, #riModal #riDone { padding-left:8px; padding-right:8px; }
+    #riModal .modal-footer { padding:18px 44px; }
     #riModal .modal-footer .btn { padding:10px 26px; }
     #riModal .ri-sec { padding:20px 22px; margin-bottom:16px; border-radius:16px; }
     #riModal .ri-sec .tt { margin-bottom:14px; }
@@ -172,8 +174,9 @@
     #riModal .ri-reason .nm { font-size:14px; }
     #riModal .ri-reason .fix { padding:6px 8px 6px 12px; }
     #riModal .ri-rows { max-height:240px; }
-    #riModal .modal-body .row { margin-left:-10px; margin-right:-10px; }
-    #riModal .modal-body .row > [class*="col-"] { padding-left:10px; padding-right:10px; }
+    #riModal .modal-body .row { margin-left:-12px; margin-right:-12px; }
+    #riModal .modal-body .row > [class*="col-"] { padding-left:12px; padding-right:12px; }
+    #riModal .ri-sec { margin-left:2px; margin-right:2px; }
     #riModal .form-control-sm { height:34px; padding:4px 10px; }
     #riModal .alert { padding:.7rem 1rem; margin-bottom:.6rem; }
 </style>
